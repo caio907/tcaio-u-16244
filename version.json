@@ -1,6 +1,6 @@
 {
-  "versionCode": 90,
-  "versionName": "3.69",
+  "versionCode": 91,
+  "versionName": "3.70",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Correção na verificação de atualizações. Toque em Atualizar para baixar."
+  "notes": "Correção na verificação de atualizações. Toque em Atualizar para baixar a versão nova."
 }
