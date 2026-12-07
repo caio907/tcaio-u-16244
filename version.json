@@ -1,6 +1,6 @@
 {
-  "versionCode": 108,
-  "versionName": "3.87",
+  "versionCode": 109,
+  "versionName": "3.88",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Correção do endereço de controle da LG na transmissão. Toque em Atualizar para baixar."
+  "notes": "Vídeo por link (MP4) toca dentro do app e libera o botão de transmitir. Toque em Atualizar para baixar."
 }
