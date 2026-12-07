@@ -1,6 +1,6 @@
 {
-  "versionCode": 98,
-  "versionName": "3.77",
+  "versionCode": 99,
+  "versionName": "3.78",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Correção: setas esquerda/direita não mexem mais na barra do vídeo com a grade de canais aberta."
+  "notes": "Transmissão para TV/Xbox mais compatível (LG e Xbox One). Toque em Atualizar para baixar."
 }
