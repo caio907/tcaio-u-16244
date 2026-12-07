@@ -1,6 +1,6 @@
 {
-  "versionCode": 100,
-  "versionName": "3.79",
+  "versionCode": 101,
+  "versionName": "3.80",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Descoberta de TVs melhorada (encontra LG/Xbox com mais facilidade). Toque em Atualizar para baixar."
+  "notes": "Diagnóstico na busca de TVs (mostra respostas/endereços da rede). Toque em Atualizar para baixar."
 }
