@@ -1,6 +1,6 @@
 {
-  "versionCode": 95,
-  "versionName": "3.74",
+  "versionCode": 96,
+  "versionName": "3.75",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Correção do topo da tela de perfis (título não cola mais no logo) e letra da prévia centralizada."
+  "notes": "Seta para cima no player abre a grade de canais (controle remoto). Toque em Atualizar para baixar."
 }
