@@ -1,6 +1,6 @@
 {
-  "versionCode": 109,
-  "versionName": "3.88",
+  "versionCode": 110,
+  "versionName": "3.89",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Vídeo por link (MP4) toca dentro do app e libera o botão de transmitir. Toque em Atualizar para baixar."
+  "notes": "Transmissão usa o perfil de formato que a própria TV declara (corrige o erro 716 da LG). Toque em Atualizar."
 }
