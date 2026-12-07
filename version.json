@@ -1,6 +1,6 @@
 {
-  "versionCode": 94,
-  "versionName": "3.73",
+  "versionCode": 95,
+  "versionName": "3.74",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Tela de perfis modernizada (topo arrumado e botões alinhados). Toque em Atualizar para baixar."
+  "notes": "Correção do topo da tela de perfis (título não cola mais no logo) e letra da prévia centralizada."
 }
