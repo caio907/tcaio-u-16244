@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "3.82",
+  "versionCode": 104,
+  "versionName": "3.83",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Diagnóstico da busca de TVs mostra os aparelhos vistos pelo nome. Toque em Atualizar para baixar."
+  "notes": "Diagnóstico da busca de TVs mais detalhado (endereços e descrições lidas). Toque em Atualizar para baixar."
 }
