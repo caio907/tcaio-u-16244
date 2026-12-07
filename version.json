@@ -1,6 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "3.91",
+  "versionCode": 113,
+  "versionName": "3.92",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Diagnóstico completo dos formatos aceitos pela TV no erro de transmissão. Toque em Atualizar para baixar."
+  "notes": "Transmissão usa o perfil de vídeo mais alto declarado pela TV (corrige o erro 716 da LG). Toque em Atualizar."
 }
