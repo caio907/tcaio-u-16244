@@ -1,6 +1,6 @@
 {
-  "versionCode": 99,
-  "versionName": "3.78",
+  "versionCode": 100,
+  "versionName": "3.79",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Transmissão para TV/Xbox mais compatível (LG e Xbox One). Toque em Atualizar para baixar."
+  "notes": "Descoberta de TVs melhorada (encontra LG/Xbox com mais facilidade). Toque em Atualizar para baixar."
 }
