@@ -1,6 +1,6 @@
 {
-  "versionCode": 130,
-  "versionName": "4.09",
+  "versionCode": 131,
+  "versionName": "4.10",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Modo admin ganhou Fonte de filmes (catálogo JSON próprio). Toque em Atualizar para baixar."
+  "notes": "Fonte de filmes: agora aceita colar o JSON direto no campo. Toque em Atualizar para baixar."
 }
