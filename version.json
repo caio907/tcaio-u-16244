@@ -1,6 +1,6 @@
 {
-  "versionCode": 137,
-  "versionName": "4.16",
+  "versionCode": 138,
+  "versionName": "4.17",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Botão Adicionar Filme na aba Filmes (salva sempre lá, com editar e excluir). Toque em Atualizar para baixar."
+  "notes": "Correção: filme adicionado aparece na aba Filmes (e sai da lista de canais). Toque em Atualizar para baixar."
 }
