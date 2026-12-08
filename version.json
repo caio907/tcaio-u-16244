@@ -1,6 +1,6 @@
 {
-  "versionCode": 123,
-  "versionName": "4.02",
+  "versionCode": 124,
+  "versionName": "4.03",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Cache do WebView limitado com limpeza automática acima de 60 MB. Toque em Atualizar para baixar."
+  "notes": "Verificar atualizações agora baixa e instala direto pelo app. Toque em Atualizar para baixar."
 }
