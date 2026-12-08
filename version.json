@@ -1,6 +1,6 @@
 {
-  "versionCode": 131,
-  "versionName": "4.10",
+  "versionCode": 132,
+  "versionName": "4.11",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Fonte de filmes: agora aceita colar o JSON direto no campo. Toque em Atualizar para baixar."
+  "notes": "Fonte de filmes: modal aparece por cima da tela de perfis e mostra quantos itens foram lidos. Toque em Atualizar."
 }
