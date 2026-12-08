@@ -1,6 +1,6 @@
 {
-  "versionCode": 141,
-  "versionName": "4.20",
+  "versionCode": 142,
+  "versionName": "4.21",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Pôsteres da aba Filmes com editar/excluir, e campos de nota, classificação, sinopse, diretor e elenco no Adicionar Filme. Toque em Atualizar."
+  "notes": "Correção: página do filme abria com erro ao montar diretor/elenco. Toque em Atualizar para baixar."
 }
