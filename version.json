@@ -1,6 +1,6 @@
 {
-  "versionCode": 139,
-  "versionName": "4.18",
+  "versionCode": 140,
+  "versionName": "4.19",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Aba Filmes só com Filmes, sem categorias de canais. Toque em Atualizar para baixar."
+  "notes": "Aba Filmes em grade de pôsteres; tocar abre a página do filme (nota, classificação, sinopse, diretor/elenco, Assistir). Toque em Atualizar."
 }
