@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "2.34",
+  "versionCode": 39,
+  "versionName": "2.35",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Prévia toca o canal no quadradinho enquanto você navega; OK continua indo pra tela cheia. Toque em Atualizar."
+  "notes": "Prévia da Fazenda via link direto, sem barra preta na prévia e nomes sem corte. Toque em Atualizar para baixar."
 }
