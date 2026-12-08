@@ -1,6 +1,6 @@
 {
-  "versionCode": 126,
-  "versionName": "4.05",
+  "versionCode": 127,
+  "versionName": "4.06",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Ícones novos, Letra maior no lugar do Modo Simples e Feliz Natal na tela de perfis. Toque em Atualizar."
+  "notes": "Abertura animada com a marca e zoom do avatar ao entrar no perfil. Toque em Atualizar para baixar."
 }
