@@ -1,6 +1,6 @@
 {
-  "versionCode": 116,
-  "versionName": "3.95",
+  "versionCode": 117,
+  "versionName": "3.96",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Transmissão tenta todos os endereços de reprodução declarados pela TV (corrige recusa 716 em algumas LGs). Toque em Atualizar."
+  "notes": "Transmissão confere na TV se começou a tocar de verdade (mostra o estado). Toque em Atualizar para baixar."
 }
