@@ -1,6 +1,6 @@
 {
-  "versionCode": 132,
-  "versionName": "4.11",
+  "versionCode": 133,
+  "versionName": "4.12",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Fonte de filmes: modal aparece por cima da tela de perfis e mostra quantos itens foram lidos. Toque em Atualizar."
+  "notes": "Itens da fonte: app extrai o link direto do vídeo da página incorporada antes de tocar. Toque em Atualizar."
 }
