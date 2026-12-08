@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "2.30",
+  "versionCode": 35,
+  "versionName": "2.31",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Autoplay reforçado e botão Atualizar app igual ao do celular. Toque em Atualizar para baixar."
+  "notes": "Correção: erro vermelho ao focar/clicar em Atualizar app. Toque em Atualizar para baixar."
 }
