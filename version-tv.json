@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "2.33",
+  "versionCode": 38,
+  "versionName": "2.34",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Sem botão X no player (sair pelo voltar do controle) e layout adaptado a telas grandes/pequenas. Toque em Atualizar para baixar."
+  "notes": "Prévia toca o canal no quadradinho enquanto você navega; OK continua indo pra tela cheia. Toque em Atualizar."
 }
