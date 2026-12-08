@@ -1,6 +1,6 @@
 {
-  "versionCode": 129,
-  "versionName": "4.08",
+  "versionCode": 130,
+  "versionName": "4.09",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Tela de perfil limpa (sem fileira de cores, avatares com moldura neutra) e animada. Toque em Atualizar para baixar."
+  "notes": "Modo admin ganhou Fonte de filmes (catálogo JSON próprio). Toque em Atualizar para baixar."
 }
