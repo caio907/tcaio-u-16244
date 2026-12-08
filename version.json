@@ -1,6 +1,6 @@
 {
-  "versionCode": 136,
-  "versionName": "4.15",
+  "versionCode": 137,
+  "versionName": "4.16",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Abas TV ao Vivo | Filmes: a fonte fica na área Filmes, separada dos canais. Toque em Atualizar para baixar."
+  "notes": "Botão Adicionar Filme na aba Filmes (salva sempre lá, com editar e excluir). Toque em Atualizar para baixar."
 }
