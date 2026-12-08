@@ -1,6 +1,6 @@
 {
-  "versionCode": 149,
-  "versionName": "4.28",
+  "versionCode": 150,
+  "versionName": "4.29",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "De volta ao modo só canais: abas e filmes desativados, resto das melhorias mantido. Toque em Atualizar para baixar."
+  "notes": "Correção: toques automáticos do player são cancelados ao sair do canal (sem toques sozinhos na tela inicial). Toque em Atualizar."
 }
