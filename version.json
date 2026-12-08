@@ -1,6 +1,6 @@
 {
-  "versionCode": 128,
-  "versionName": "4.07",
+  "versionCode": 129,
+  "versionName": "4.08",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Entrada no perfil nova: avatar voa pro centro com anel de luz e nome letra a letra. Toque em Atualizar para baixar."
+  "notes": "Tela de perfil limpa (sem fileira de cores, avatares com moldura neutra) e animada. Toque em Atualizar para baixar."
 }
