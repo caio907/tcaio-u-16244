@@ -1,6 +1,6 @@
 {
-  "versionCode": 127,
-  "versionName": "4.06",
+  "versionCode": 128,
+  "versionName": "4.07",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Abertura animada com a marca e zoom do avatar ao entrar no perfil. Toque em Atualizar para baixar."
+  "notes": "Entrada no perfil nova: avatar voa pro centro com anel de luz e nome letra a letra. Toque em Atualizar para baixar."
 }
