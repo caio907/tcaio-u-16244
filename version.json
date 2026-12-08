@@ -1,6 +1,6 @@
 {
-  "versionCode": 114,
-  "versionName": "3.93",
+  "versionCode": 115,
+  "versionName": "3.94",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Botão para interromper a transmissão pelo celular. Toque em Atualizar para baixar."
+  "notes": "Transmissão LG: pausas entre comandos e formato estilo BubbleUPnP. Toque em Atualizar para baixar."
 }
