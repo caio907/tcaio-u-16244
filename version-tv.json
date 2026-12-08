@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "2.36",
+  "versionCode": 41,
+  "versionName": "2.37",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Sair do app com dois voltar (aviso na primeira). Toque em Atualizar para baixar."
+  "notes": "Dois voltar sai direto do app (sem passar pela aba Todos os Canais). Toque em Atualizar para baixar."
 }
