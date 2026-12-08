@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "2.32",
+  "versionCode": 37,
+  "versionName": "2.33",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Player incorporado toca sozinho ao carregar (toque automático no play). Toque em Atualizar para baixar."
+  "notes": "Sem botão X no player (sair pelo voltar do controle) e layout adaptado a telas grandes/pequenas. Toque em Atualizar para baixar."
 }
