@@ -1,6 +1,6 @@
 {
-  "versionCode": 150,
-  "versionName": "4.29",
+  "versionCode": 151,
+  "versionName": "4.30",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Correção: toques automáticos do player são cancelados ao sair do canal (sem toques sozinhos na tela inicial). Toque em Atualizar."
+  "notes": "Um só toque automático no player, cancelado ao sair/fechar (sem toques repetidos). Toque em Atualizar para baixar."
 }
