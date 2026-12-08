@@ -1,6 +1,6 @@
 {
-  "versionCode": 120,
-  "versionName": "3.99",
+  "versionCode": 121,
+  "versionName": "4.00",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Aviso de canal incorporado em cor neutra (não parece erro). Toque em Atualizar para baixar."
+  "notes": "Visual novo: paleta violeta/ciano e ícone de nuvem com play (sem nada de vermelho Netflix). Toque em Atualizar."
 }
