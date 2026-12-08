@@ -1,6 +1,6 @@
 {
-  "versionCode": 115,
-  "versionName": "3.94",
+  "versionCode": 116,
+  "versionName": "3.95",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Transmissão LG: pausas entre comandos e formato estilo BubbleUPnP. Toque em Atualizar para baixar."
+  "notes": "Transmissão tenta todos os endereços de reprodução declarados pela TV (corrige recusa 716 em algumas LGs). Toque em Atualizar."
 }
