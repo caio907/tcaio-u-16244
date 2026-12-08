@@ -1,6 +1,6 @@
 {
-  "versionCode": 133,
-  "versionName": "4.12",
+  "versionCode": 134,
+  "versionName": "4.13",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Itens da fonte: app extrai o link direto do vídeo da página incorporada antes de tocar. Toque em Atualizar."
+  "notes": "Players incorporados não abrem mais abas/anúncios no navegador antes de rodar. Toque em Atualizar para baixar."
 }
