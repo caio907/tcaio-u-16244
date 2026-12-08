@@ -1,6 +1,6 @@
 {
-  "versionCode": 147,
-  "versionName": "4.26",
+  "versionCode": 148,
+  "versionName": "4.27",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Tela do filme em tela cheia (sem barras laterais, sem distorcer). Toque em Atualizar para baixar."
+  "notes": "Código de transferência agora inclui seus filmes (fonte + adicionados). Toque em Atualizar para baixar."
 }
