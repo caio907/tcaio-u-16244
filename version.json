@@ -1,6 +1,6 @@
 {
-  "versionCode": 117,
-  "versionName": "3.96",
+  "versionCode": 118,
+  "versionName": "3.97",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Transmissão confere na TV se começou a tocar de verdade (mostra o estado). Toque em Atualizar para baixar."
+  "notes": "Controle PS4: loop de leitura se religa sozinho se pausar, e o foco volta ao canal ao sair do player. Toque em Atualizar."
 }
