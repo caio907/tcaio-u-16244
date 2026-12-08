@@ -1,6 +1,6 @@
 {
-  "versionCode": 119,
-  "versionName": "3.98",
+  "versionCode": 120,
+  "versionName": "3.99",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Aviso de canal incorporado mais claro (indica o espelhamento). Toque em Atualizar para baixar."
+  "notes": "Aviso de canal incorporado em cor neutra (não parece erro). Toque em Atualizar para baixar."
 }
