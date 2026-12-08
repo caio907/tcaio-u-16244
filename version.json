@@ -1,6 +1,6 @@
 {
-  "versionCode": 145,
-  "versionName": "4.24",
+  "versionCode": 146,
+  "versionName": "4.25",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Player de filmes limpo (sem botões laterais) e enquadramento preenchendo a tela. Toque em Atualizar para baixar."
+  "notes": "Filmes em moldura 21:9 preenchendo a largura, sem distorcer. Toque em Atualizar para baixar."
 }
