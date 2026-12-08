@@ -1,6 +1,6 @@
 {
-  "versionCode": 135,
-  "versionName": "4.14",
+  "versionCode": 136,
+  "versionName": "4.15",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Editar canais personalizados e vídeos por link (lápis ao lado da lixeira no admin). Toque em Atualizar."
+  "notes": "Abas TV ao Vivo | Filmes: a fonte fica na área Filmes, separada dos canais. Toque em Atualizar para baixar."
 }
