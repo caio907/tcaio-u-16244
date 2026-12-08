@@ -1,6 +1,6 @@
 {
-  "versionCode": 122,
-  "versionName": "4.01",
+  "versionCode": 123,
+  "versionName": "4.02",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Decoração leve de Natal: neve suave e pisca-pisca no topo. Toque em Atualizar para baixar."
+  "notes": "Cache do WebView limitado com limpeza automática acima de 60 MB. Toque em Atualizar para baixar."
 }
