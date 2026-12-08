@@ -1,6 +1,6 @@
 {
-  "versionCode": 143,
-  "versionName": "4.22",
+  "versionCode": 144,
+  "versionName": "4.23",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Ao entrar no perfil, abre sempre na aba TV ao Vivo. Toque em Atualizar para baixar."
+  "notes": "Embeds: app tenta o link direto de novo e pula sozinho as telas de verificação/servidor do provedor. Toque em Atualizar."
 }
