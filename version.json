@@ -1,6 +1,6 @@
 {
-  "versionCode": 140,
-  "versionName": "4.19",
+  "versionCode": 141,
+  "versionName": "4.20",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Aba Filmes em grade de pôsteres; tocar abre a página do filme (nota, classificação, sinopse, diretor/elenco, Assistir). Toque em Atualizar."
+  "notes": "Pôsteres da aba Filmes com editar/excluir, e campos de nota, classificação, sinopse, diretor e elenco no Adicionar Filme. Toque em Atualizar."
 }
