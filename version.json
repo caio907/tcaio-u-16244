@@ -1,6 +1,6 @@
 {
-  "versionCode": 144,
-  "versionName": "4.23",
+  "versionCode": 145,
+  "versionName": "4.24",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Embeds: app tenta o link direto de novo e pula sozinho as telas de verificação/servidor do provedor. Toque em Atualizar."
+  "notes": "Player de filmes limpo (sem botões laterais) e enquadramento preenchendo a tela. Toque em Atualizar para baixar."
 }
