@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "2.38",
+  "versionCode": 43,
+  "versionName": "2.39",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Bloqueio total de anuncios e pop-ups. Toque em Atualizar para baixar."
+  "notes": "Correcao da instalacao (pacote invalido) + bloqueio de anuncios. Toque em Atualizar para baixar."
 }
