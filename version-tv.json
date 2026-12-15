@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "2.40",
+  "versionCode": 45,
+  "versionName": "2.41",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Bloqueia links de anuncio (intent://, Shopee etc.) e nao mostra mais pagina de erro. Toque em Atualizar."
+  "notes": "Correcao: links de anuncio (Shopee, intent://) agora bloqueados no Android 7+. Toque em Atualizar."
 }
