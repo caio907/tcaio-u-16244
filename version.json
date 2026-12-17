@@ -1,6 +1,6 @@
 {
-  "versionCode": 153,
-  "versionName": "4.32",
+  "versionCode": 154,
+  "versionName": "4.33",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "O player agora começa a tocar sozinho ao entrar no canal. Toque em Atualizar para baixar."
+  "notes": "O botao de play agora inicia/pausa o video de verdade (e o controle tambem). Toque em Atualizar."
 }
