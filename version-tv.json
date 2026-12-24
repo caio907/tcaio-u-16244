@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "2.41",
+  "versionCode": 46,
+  "versionName": "2.42",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Correcao: links de anuncio (Shopee, intent://) agora bloqueados no Android 7+. Toque em Atualizar."
+  "notes": "Sem anuncios: o canal toca pelo video direto (sem a pagina cheia de propaganda). Bloqueio de banners, pop-ups e redirecionamentos reforçado. Toque em Atualizar para baixar."
 }
