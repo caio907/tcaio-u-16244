@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "2.61",
+  "versionCode": 66,
+  "versionName": "2.62",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Play automatico reforçado: Espaco no player aos 5s e reforços aos 12s/20s se o video nao estiver fluindo; video da pagina toca assim que fica pronto. Toque em Atualizar quando abrir."
+  "notes": "Navegacao mais leve: previa so atualiza apos 120ms parado no canal, lista fora da tela nao desenha, e leitura do controle 4x mais leve. Toque em Atualizar quando abrir."
 }
