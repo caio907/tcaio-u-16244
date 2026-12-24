@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "2.63",
+  "versionCode": 68,
+  "versionName": "2.64",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Nome trocado: agora e Caio Play TV. Dados salvos continuam os mesmos. Toque em Atualizar quando abrir."
+  "notes": "Abre mais rapido: tela cheia na hora ao selecionar, endereco do video guardado por 30 min entre aberturas e renovacao automatica se expirar. Nome agora e Caio Play TV."
 }
