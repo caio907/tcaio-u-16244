@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "2.57",
+  "versionCode": 62,
+  "versionName": "2.58",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Relogio e botao Atualizar removidos da tela. Play automatico nos canais de pagina (Espaco aos 5s) mantido. Toque em Atualizar quando abrir."
+  "notes": "AdGuard e Cloudflare 1.1.1.1 embutidos no app: padrao Automatico usa AdGuard e assume Cloudflare se falhar. Botao DNS no app troca o modo. Toque em Atualizar quando abrir."
 }
