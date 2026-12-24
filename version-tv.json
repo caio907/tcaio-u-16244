@@ -1,6 +1,6 @@
 {
-  "versionCode": 62,
-  "versionName": "2.58",
+  "versionCode": 63,
+  "versionName": "2.59",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "AdGuard e Cloudflare 1.1.1.1 embutidos no app: padrao Automatico usa AdGuard e assume Cloudflare se falhar. Botao DNS no app troca o modo. Toque em Atualizar quando abrir."
+  "notes": "Modo Automatico agora consulta AdGuard e Cloudflare 1.1.1.1 JUNTOS em paralelo a cada endereco novo: o primeiro que responder vence. Toque em Atualizar quando abrir."
 }
