@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "2.56",
+  "versionCode": 61,
+  "versionName": "2.57",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Canais que abriam pausados agora recebem Espaco automatico no player aos 5s (e reforco aos 9s se nao estiver fluindo). OK no centro tambem da play. Toque em Atualizar."
+  "notes": "Relogio e botao Atualizar removidos da tela. Play automatico nos canais de pagina (Espaco aos 5s) mantido. Toque em Atualizar quando abrir."
 }
