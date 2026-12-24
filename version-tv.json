@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "2.50",
+  "versionCode": 55,
+  "versionName": "2.51",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Ao selecionar o canal ele roda sozinho (sem precisar apertar play). Se pausar, basta apertar OK no centro do controle. Toque em Atualizar."
+  "notes": "Voltar agora corta o som na hora em todos os canais (player nativo, video da pagina e previa). Toque em Atualizar."
 }
