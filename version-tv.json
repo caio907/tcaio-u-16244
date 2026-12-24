@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "2.43",
+  "versionCode": 48,
+  "versionName": "2.44",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Correcao: previa dos canais volta a tocar (playlist liberada com CORS). Se o player nativo falhar, volta sozinho para o video na tela. Toque em Atualizar."
+  "notes": "DNS particular dns.adguard-dns.com dentro do app (buscas, playlist e player) + botao DNS particular que abre o ajuste do Android. Toque em Atualizar."
 }
