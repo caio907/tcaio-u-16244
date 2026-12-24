@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "2.54",
+  "versionCode": 59,
+  "versionName": "2.55",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "A barra de controles some sozinha apos 3 segundos e o video fica limpo embaixo. Ela volta ao apertar OK ou mexer no controle. Toque em Atualizar."
+  "notes": "Ao abrir o canal, o app espera 5 segundos e toca sozinho no meio da tela para rodar o video. Se voce apertar OK antes, o toque automatico e cancelado. Toque em Atualizar."
 }
