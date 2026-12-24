@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "2.55",
+  "versionCode": 60,
+  "versionName": "2.56",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Ao abrir o canal, o app espera 5 segundos e toca sozinho no meio da tela para rodar o video. Se voce apertar OK antes, o toque automatico e cancelado. Toque em Atualizar."
+  "notes": "Canais que abriam pausados agora recebem Espaco automatico no player aos 5s (e reforco aos 9s se nao estiver fluindo). OK no centro tambem da play. Toque em Atualizar."
 }
