@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "2.44",
+  "versionCode": 49,
+  "versionName": "2.45",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "DNS particular dns.adguard-dns.com dentro do app (buscas, playlist e player) + botao DNS particular que abre o ajuste do Android. Toque em Atualizar."
+  "notes": "Layout novo estilo UniTV: barra de icones (TV/Esportes/Busca), canais compactos com numero e programa atual, EPG do dia com progresso, central de esportes ao vivo em cards e busca com teclado na tela. Toque em Atualizar."
 }
