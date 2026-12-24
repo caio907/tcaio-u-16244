@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "2.52",
+  "versionCode": 57,
+  "versionName": "2.53",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Em tela cheia, o OK do centro do controle da play/pause em qualquer canal, sem precisar de seta. Voltar corta o som na hora. Toque em Atualizar."
+  "notes": "Otimização: navegação sem animação de rolagem, logos sem sombra cara, player com buffer menor e mais memória livre na TV box. Toque em Atualizar."
 }
