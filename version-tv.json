@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "2.51",
+  "versionCode": 56,
+  "versionName": "2.52",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Voltar agora corta o som na hora em todos os canais (player nativo, video da pagina e previa). Toque em Atualizar."
+  "notes": "Em tela cheia, o OK do centro do controle da play/pause em qualquer canal, sem precisar de seta. Voltar corta o som na hora. Toque em Atualizar."
 }
