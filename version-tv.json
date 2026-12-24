@@ -1,6 +1,6 @@
 {
-  "versionCode": 68,
-  "versionName": "2.64",
+  "versionCode": 69,
+  "versionName": "2.65",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Abre mais rapido: tela cheia na hora ao selecionar, endereco do video guardado por 30 min entre aberturas e renovacao automatica se expirar. Nome agora e Caio Play TV."
+  "notes": "Canais que falhavam no player nativo agora tocam o video direto na tela do app (OK no centro = play, sem seta). O app lembra e vai direto nessa opcao na proxima abertura."
 }
