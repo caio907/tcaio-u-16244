@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "2.46",
+  "versionCode": 51,
+  "versionName": "2.47",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Aba de Esportes removida. Fica so a TV ao Vivo no layout novo, com busca, EPG e DNS AdGuard. Toque em Atualizar."
+  "notes": "Desempenho: previa dos canais mais rapida (cache e menos espera), DNS com resposta curta e relogio leve. Toque em Atualizar."
 }
