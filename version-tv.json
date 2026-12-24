@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "2.48",
+  "versionCode": 53,
+  "versionName": "2.49",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Sem previa automatica: passar por cima do canal nao roda o player. O video so abre ao selecionar o canal (OK/clique). Toque em Atualizar."
+  "notes": "Sem previa automatica e sem grade de EPG: o video so roda ao selecionar o canal e aparecem so o programa atual (AGORA) e o proximo (A SEGUIR). Toque em Atualizar."
 }
