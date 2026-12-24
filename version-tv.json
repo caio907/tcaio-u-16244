@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "2.47",
+  "versionCode": 52,
+  "versionName": "2.48",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Desempenho: previa dos canais mais rapida (cache e menos espera), DNS com resposta curta e relogio leve. Toque em Atualizar."
+  "notes": "Sem previa automatica: passar por cima do canal nao roda o player. O video so abre ao selecionar o canal (OK/clique). Toque em Atualizar."
 }
