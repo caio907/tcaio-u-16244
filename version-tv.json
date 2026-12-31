@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "2.65",
+  "versionCode": 70,
+  "versionName": "2.66",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlayTV.apk",
-  "notes": "Canais que falhavam no player nativo agora tocam o video direto na tela do app (OK no centro = play, sem seta). O app lembra e vai direto nessa opcao na proxima abertura."
+  "notes": "Intro/splash animation removida. Layout UniTV-like denso. Navegacao otimizada. Player auto-play reforcado para ESPN e canais embed. Nome do app: Caio Play TV."
 }

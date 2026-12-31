@@ -1,6 +1,6 @@
 {
-  "versionCode": 155,
-  "versionName": "4.34",
+  "versionCode": 156,
+  "versionName": "4.35",
   "apkUrl": "https://github.com/caio907/tcaio-u-16244/releases/latest/download/NuvemPlay.apk",
-  "notes": "Inicio automatico reforcado: toca com som e, se o aparelho bloquear, toca mudo (toque no video para ouvir). Toque em Atualizar."
+  "notes": "Removida aba \"Seus canais mais vistos\". Import NUVEMPLAY1: pronto para colar no app. Player auto-play refor\u00e7ado."
 }
